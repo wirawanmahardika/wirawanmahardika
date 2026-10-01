@@ -1,21 +1,21 @@
 # Hi, I'm Wirawan Mahardika 👋
 
-**Fullstack Engineer | Transisi menuju AI Engineering**  
-Spesialisasi pada ekosistem **Go (Golang)**, arsitektur **RAG (Retrieval-Augmented Generation)**, integrasi **Fintech**, dan pengembangan **SaaS Multi-Tenant**.
+**Software Engineer / Fullstack Engineer**  
+Fokus pada pembangunan sistem backend berskala tinggi dengan **Go (Golang)**, integrasi **AI API**, serta pengembangan antarmuka frontend yang modern dan efisien.
 
 ---
 
 ## ⚡ Technical Core & Metrics
 
-| Kategori                      | Spesifikasi & Technologies                                                       |
-| :---------------------------- | :------------------------------------------------------------------------------- |
-| **Primary Backend**           | **Go (Golang)**, **Fiber Framework**, RESTful API Architecture                   |
-| **AI & LLM Integration**      | **Gemini API**, Sistem **RAG** (Extraction, Document Comparison, Contextual Q&A) |
-| **Frontend Stack**            | **HTMX**, **Alpine.js**, **React.js**, **Next.js**, Tailwind CSS, **a-h/templ**  |
-| **Database & Caching**        | MySQL, PostgreSQL, MongoDB, SQLite, Redis                                        |
-| **Fintech & API Integration** | Midtrans (Payment Gateway), Digiflazz (Digital Aggregator), WhatsApp Gateway     |
-| **DevOps & Geospatial**       | Docker, Nginx, Systemd, OpenStreetMap (GIS)                                      |
-| **Legacy / Maintenance**      | PHP (CodeIgniter, Laravel), JavaScript (ES6+), Python                            |
+| Kategori               | Spesifikasi & Technologies                                                                 |
+| :--------------------- | :----------------------------------------------------------------------------------------- |
+| **Languages**          | **Go (Golang)**, **TypeScript**, JavaScript (ES6+), PHP, Python                            |
+| **Backend Frameworks** | **Go (Fiber)**, **Node.js (ExpressJS, ElysiaJS)**, **PHP (Laravel)**, **Python (FastAPI)** |
+| **Frontend Stack**     | **ReactJS**, **HTMX**, **Alpine.js**, HTML5, CSS3                                          |
+| **Databases**          | MySQL, PostgreSQL, MongoDB, SQLite, Redis                                                  |
+| **AI Integration**     | Integrasi **AI API** pada sistem backend & ekosistem aplikasi                              |
+| **DevOps & CI/CD**     | **GitHub Actions (CI/CD)**, Docker, Nginx, Systemd                                         |
+| **Version Control**    | Git                                                                                        |
 
 ---
 
@@ -25,9 +25,9 @@ Spesialisasi pada ekosistem **Go (Golang)**, arsitektur **RAG (Retrieval-Augment
 
 _Role: Frontend Intern & Freelance Fullstack Developer_
 
-- **Dashboard Systems**: Membangun dashboard sistem produksi kompleks dengan visualisasi data interaktif dan pemetaan geografis desa menggunakan **OpenStreetMap (GIS)**.
-- **Backend Maintenance**: Pengelolaan dan pemeliharaan backend berbasis **PHP (CodeIgniter)**.
-- **Special RAG Implementation**: Meriset serta mengimplementasikan sistem **RAG** berbasis **Gemini API** untuk ekstraksi dokumen, perbandingan otomatis 2 dokumen berbasis parameter kustom, dan antarmuka tanya-jawab cerdas.
+- **Dashboard Systems**: Membangun dashboard sistem produksi kompleks dengan visualisasi data interaktif.
+- **Backend Maintenance**: Pengelolaan dan pemeliharaan backend berbasis **PHP**.
+- **AI API Integration**: Mengintegrasikan antarmuka dan backend sistem dengan **AI API** untuk pemrosesan dokumen dan penarikan informasi kontekstual.
 
 ---
 
@@ -42,26 +42,22 @@ Sistem SaaS Multi-tenant aktif untuk operasional usaha laundry:
 - Sistem **Membership Loyalty** berbasis poin & langganan.
 - **Tech Stack**: Go (Fiber), HTMX, Alpine.js, MySQL, Docker.
 
-### 2. Fintech & E-commerce Top-Up Platform
+### 2. Document Analysis & AI-Powered System
 
-- Engine transaksi otomatis dengan integrasi **Midtrans Payment Gateway** dan **Digiflazz Aggregator**.
-- Menangani alur transaksi real-time dan sinkronisasi status pembayaran otomatis.
-
-### 3. Real-Time Document Analysis System
-
-- Sistem berbasis LLM (Gemini API) untuk parsing dokumen, analisis komparatif, dan penarikan informasi kontekstual.
+- Sistem pengolahan dokumen dan analisis data berbasis integrasi **AI API** untuk analisis komparatif dan ekstraksi informasi.
 
 ---
 
 ## 🎯 Current Focus
 
-- **AI Engineering Transition**: Memperdalam struktur data, optimasi algoritma, serta indexing database untuk efisiensi pemrosesan data skala besar.
-- **Infra & DevOps**: Eksplorasi otomasi deployment dan manajemen container (**Docker**) untuk mendukung ekosistem AI.
+- **Backend Engineering & Architecture**: Memperkuat fondasi pada optimasi algoritma, struktur data, dan arsitektur database berskala tinggi.
+- **Infrastructure & CI/CD**: Memperdalam otomasi deployment melalui **GitHub Actions** dan manajemen container (**Docker**) untuk mendukung ekosistem backend yang andal.
 
 ---
 
 ## 📬 Contact & Links
 
+- **Website**: [wirawanmahardika.web.id](https://wirawanmahardika.web.id/)
 - **Email**: [wirawanmahardika10@gmail.com](mailto:wirawanmahardika10@gmail.com)
 - **LinkedIn**: [linkedin.com/in/wirawan-mahardika](https://www.linkedin.com/in/wirawan-mahardika)
 - **GitHub**: [github.com/wirawanmahardika](https://github.com/wirawanmahardika)
