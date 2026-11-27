@@ -1,4 +1,4 @@
-# Hi, I'm Wirawan Mahardika 👋
+# Hi, I am Wirawan Mahardika 👋
 
 **Software Engineer / Fullstack Engineer**  
 Fokus pada pembangunan sistem backend berskala tinggi dengan **Go (Golang)**, integrasi **AI API**, serta pengembangan antarmuka frontend yang modern dan efisien.
